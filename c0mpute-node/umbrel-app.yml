@@ -2,7 +2,7 @@ manifestVersion: 1
 id: c0mpute-node
 category: networking
 name: c0mpute node
-version: "0.3.166"
+version: "0.3.168"
 tagline: Rent your idle CPU, GPU and disk to the c0mpute network
 icon: https://c0mpute.com/icon-512.png
 description: >-
