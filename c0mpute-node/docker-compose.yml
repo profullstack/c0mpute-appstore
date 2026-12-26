@@ -7,7 +7,7 @@ services:
       APP_PORT: 8080
 
   worker:
-    image: ghcr.io/profullstack/c0mpute-worker:0.3.232@sha256:3d2519b57f1123d97cb4f9556a7fd962c80997771388007cc22ed44b7105e3c5
+    image: ghcr.io/profullstack/c0mpute-worker:0.3.234@sha256:15a81c551f42def4a1de50a844ce25cb72ca6ac7c1fe2dd80e9c8ca5287552b1
     restart: on-failure
     stop_grace_period: 1m
     volumes:
